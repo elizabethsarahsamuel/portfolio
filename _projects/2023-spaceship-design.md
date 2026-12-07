@@ -19,13 +19,9 @@ engineering solution.
 
 <h2>Statics Portfolio Project</h2>
 
-<div style="width: 100%; height: 800px; margin: 20px 0;">
-  <iframe
-    src="/assets/statics%20portfolio%20project.pdf"
-    width="100%"
-    height="100%"
-    style="border: 1px solid #ddd; border-radius: 8px;"
-    title="Statics Portfolio Project PDF">
-  </iframe>
-</div>
+<iframe
+  src="{{ '/assets/statics%20portfolio%20project.pdf' | relative_url }}"
+  width="100%"
+  height="800px">
+</iframe>
 
