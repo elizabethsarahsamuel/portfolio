@@ -17,11 +17,10 @@ member.
 There is no single correct truss design. Your objective is to develop and justify an efficient
 engineering solution.
 
-<h2>Statics Portfolio Project</h2>
+## Statics Portfolio Project
 
 <iframe
-  src="{{ '/assets/statics%20portfolio%20project.pdf' | relative_url }}"
+  src="{{ '/assets/statics-portfolio-project.pdf' | relative_url }}"
   width="100%"
   height="800px">
 </iframe>
-
