@@ -1,7 +1,7 @@
 ---
 layout: project
 title: Automobile Air-Conditioning System
-description: An automobile air-conditioning system is to be redesigned to use R-1234yf instead of R-134a. The redesigned system must provide the same evaporator cooling capacity while operating at the same evaporator temperature.The purpose is to determine what changes when the refrigerant is changed, even though the required cooling service remains the same.
+description: An automobile air-conditioning system is to be redesigned to use R-1234yf instead of R-134a. The redesigned system must provide the same evaporator cooling capacity while operating at the same evaporator temperature. The purpose is to determine what changes when the refrigerant is changed, even though the required cooling service remains the same.
 featured: false   # change to true to always show this project on your home page
 image: /assets/car%20air%20condition.jpg
 imagealt: 
